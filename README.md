@@ -10,7 +10,7 @@ https://hidato.lovable.app/
 This project is a playable puzzle game where the goal is to fill numbers in sequence on a hexagonal board.
 
 ## Screenshot
-![Hidato Screenshot](Screenshot_1.png)
+![Hidato Screenshot](Screenshot_1.png) ![Hidato Screenshot](Screenshot_2.png)
 
 ## Features
 
